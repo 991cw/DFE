@@ -1,0 +1,188 @@
+{
+  "context":  {
+     "assetTrail":  false,
+     "UnitOfMeasureScale":  0.001,
+    "Zup":  false,
+     "RepoAnim":  ""
+  },
+   "nodes":  [
+    {
+      "id":  "B1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "1000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "B1startB",
+            "descr":  "Feed first part"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "B3",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "1000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "B3startB",
+            "descr":  "Feed first box"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "B3",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "1300"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "B3stop",
+            "descr":  "Initial box feed fallback stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "B1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "1400"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "B1stop",
+            "descr":  "Initial part feed fallback stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "PP",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "3000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "loadBatch",
+            "descr":  "Load first five parts; index box and parts together"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "B3",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "36000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "transferBox",
+            "descr":  "Transfer first full box; feed next box and part"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "PP",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "40000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "loadBatch",
+            "descr":  "Load second box while gantry transports first"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "G1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "39000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "goPickup",
+            "descr":  "Pick first full box from ready position"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "B3",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "73000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "transferBox",
+            "descr":  "Transfer second full box"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "G1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "79000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "secondDestination",
+            "descr":  "Select second deposit position"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "G1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "80000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "goPickup",
+            "descr":  "Pick second full box from ready position"
+          } 
+        } 
+      ] 
+    }
+  ],
+   "sequences":  [],
+   "bookmarks":  []
+}

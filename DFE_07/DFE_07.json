@@ -32,9 +32,46 @@
     "G1.FingerLeft",
     "G1.FingerRight",
     "B3",
-    "small_box",
+    "small_box1",
+    "small_box2",
     "Grid",
-    "Box"
+    "Box",
+    "B4",
+    "BoxGuide.Left",
+    "BoxGuide.Right",
+    "Sensor.PartArrival",
+    "Sensor.PartArrival.Receiver",
+    "Sensor.BoxLoading",
+    "Sensor.BoxLoading.Receiver",
+    "Sensor.GantryPickup",
+    "Sensor.GantryPickup.Receiver",
+    "Safety_Fence1",
+    "Safety_Fence2",
+    "Safety_Fence3",
+    "Safety_Fence4",
+    "Safety_Fence5",
+    "Safety_Fence6",
+    "Safety_Fence7",
+    "Safety_Fence14",
+    "Safety_Fence8",
+    "Safety_Fence9",
+    "Safety_Fence10",
+    "Safety_Fence11",
+    "Safety_Fence12",
+    "Safety_Fence13",
+    "Safety_Fence15",
+    "Safety_Fence16",
+    "Safety_Fence17",
+    "Safety_Fence18",
+    "Safety_Fence19",
+    "Safety_Fence20",
+    "Safety_Fence21",
+    "Safety_Fence22",
+    "Safety_Fence24",
+    "Safety_Fence25",
+    "Safety_Fence26",
+    "Safety_Fence27",
+    "Safety_Fence28"
   ],
    "assets":  [
     {
@@ -54,10 +91,10 @@
       "rotation": [0, 0, 0],
       "placementRelTo": "building",
       "properties": {
-        "mass":  0,
-          "restitution":  0.3,
-         "friction":  0.0,
-         "MotionType":  "ANIMATED"
+        "mass": 0,
+         "restitution": 0.3,
+         "friction": 0,
+         "MotionType": "ANIMATED"
       },
       "statechart": {
                          "id":  "B1_SC",
@@ -81,7 +118,7 @@
                                      "entry":  {
                                            "action":  "surfaceVelocity",
                                            "target":  "B1",
-                                           "velocity":  [0, 0, 80]                         
+                                           "velocity":  [0, 0, 160]                         
             }                     
           },
                                "backward":  {
@@ -91,7 +128,7 @@
                                      "entry":  {
                                            "action":  "surfaceVelocity",
                                            "target":  "B1",
-                                           "velocity":  [0, 0, -80]                         
+                                           "velocity":  [0, 0, -160]                         
             }                     
           }                 
         }             
@@ -110,9 +147,9 @@
       "rotation": [0, 0, 0],
       "placementRelTo": "building",
       "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.95
+        "mass": 1,
+         "restitution": 0.1,
+         "friction": 0.95
       }
     },
     {
@@ -128,9 +165,9 @@
       "rotation": [0, 0, 0],
       "placementRelTo": "building",
       "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.95
+        "mass": 1,
+         "restitution": 0.1,
+         "friction": 0.95
       }
     },
     {
@@ -146,9 +183,9 @@
       "rotation": [0, 0, 0],
       "placementRelTo": "building",
       "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.95
+        "mass": 1,
+         "restitution": 0.1,
+         "friction": 0.95
       }
     },
     {
@@ -164,9 +201,9 @@
       "rotation": [0, 0, 0],
       "placementRelTo": "building",
       "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.96
+        "mass": 1,
+         "restitution": 0.1,
+         "friction": 0.96
       }
     },
     {
@@ -182,9 +219,9 @@
       "rotation": [0, 0, 0],
       "placementRelTo": "building",
       "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.97
+        "mass": 1,
+         "restitution": 0.1,
+         "friction": 0.97
       }
     },
     {
@@ -200,9 +237,9 @@
       "rotation": [0, 0, 0],
       "placementRelTo": "building",
       "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.98
+        "mass": 1,
+         "restitution": 0.1,
+         "friction": 0.98
       }
     },
     {
@@ -218,9 +255,9 @@
       "rotation": [0, 0, 0],
       "placementRelTo": "building",
       "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.99
+        "mass": 1,
+         "restitution": 0.1,
+         "friction": 0.99
       }
     },
     {
@@ -236,9 +273,9 @@
       "rotation": [0, 0, 0],
       "placementRelTo": "building",
       "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.100
+        "mass": 1,
+         "restitution": 0.1,
+         "friction": 0.1
       }
     },
     {
@@ -254,9 +291,9 @@
       "rotation": [0, 0, 0],
       "placementRelTo": "building",
       "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.101
+        "mass": 1,
+         "restitution": 0.1,
+         "friction": 0.101
       }
     },
     {
@@ -272,9 +309,9 @@
       "rotation": [0, 0, 0],
       "placementRelTo": "building",
       "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.95
+        "mass": 1,
+         "restitution": 0.1,
+         "friction": 0.95
       }
     },
     {
@@ -286,102 +323,230 @@
           "unit": 1
         }
       ],
-      "position": [72, 0, 700],
+      "position": [70, 0, -910],
       "rotation": [0, 0, 0],
       "placementRelTo": "building",
       "statechart": {
-                         "id":  "PP_SC",
-                         "initial":  "rest",
-                         "states":  {
-                             "rest":  {
-                                 "on":  {
-               "goPick":  "pick" 
-            },
-                                 "entry":  [
-                                       {
-                 "action":  "moveTo",
-                 "target":  "PP.FloatingZ",
-                 "position":  [80, 80, 0] 
+           "id":  "PP_SC",
+           "initial":  "rest",
+           "context":  {
+               "variables":  {
+                   "partReady":  0,
+                   "boxReady":  0,
+                   "loaded":  0     
+          }   
+        },
+           "states":  {
+               "rest":  {
+                   "entry":  [
+                       {
+                "action": "moveTo",
+                "target": "PP.FloatingZ",
+                "position": [-120, 80, 0],
+                "duration": 900
               },
-                                       {
-                 "action":  "moveTo",
-                 "target":  "PP.FloatingY",
-                 "position":  [-6, -40, -171]
+                       {
+                "action": "moveTo",
+                "target": "PP.FloatingY",
+                "position": [-6, -40, -171],
+                "duration": 900
               },
-                     {
-                 "action":  "moveTo",
-                 "target":  "PP.Finger1",
-                 "position":  [0, -38, 38],
-                "delay": 1000
+                       {
+                "action": "moveTo",
+                "target": "PP.Finger1",
+                "position": [0, -38, 38],
+                "delay": 900,
+                "duration": 900
               },
-                                       {
-                 "action":  "moveTo",
-                 "target":  "PP.Finger2",
-                 "position":  [0, -38, -38],
-                "delay": 1000
-              }                         
-            ]                   
-          },
-                             "pick":  {
-                                 "on":  {
-               "goPlace":  "place" ,
-               "goRest":  "rest" 
-            },
-                                 "entry":  [
-                     {
-                 "action":  "moveTo",
-                 "target":  "PP.FloatingZ",
-                 "position":  [80, 80, 0] 
-              },
-                     {
-                 "action":  "moveTo",
-                 "target":  "PP.FloatingY",
-                 "position":  [-6, -175, -171]
-              },
-                     {
-                 "action":  "moveTo",
-                 "target":  "PP.Finger1",
-                 "position":  [0, -38, 3],
-                "delay": 1500
-              },
-                                       {
-                 "action":  "moveTo",
-                 "target":  "PP.Finger2",
-                 "position":  [0, -38, -3],
-                "delay": 1500
+                       {
+                "action": "moveTo",
+                "target": "PP.Finger2",
+                "position": [0, -38, -38],
+                "delay": 900,
+                "duration": 900
               }       
-            ]                   
+            ],
+                   "on":  {
+                       "loadBatch":  {
+                           "target":  "waiting",
+                           "actions":  {
+                  "action": "sendEvent",
+                  "to": "PP_SC",
+                  "event": {
+                    "type": "updateVariableSet"
+                  },
+                  "payload": {
+                    "variable": "loaded",
+                    "value": 0
+                  }
+                }         
+              },
+                       "loadPart":  {
+                           "target":  "waiting",
+                           "actions":  {
+                  "action": "sendEvent",
+                  "to": "PP_SC",
+                  "event": {
+                    "type": "updateVariableSet"
+                  },
+                  "payload": {
+                    "variable": "loaded",
+                    "value": 0
+                  }
+                }         
+              }       
+            }     
           },
-                             "place":  {
-                                 "on":  {
-               "goRest":  "rest" 
-            },
-                                 "entry":  [
-                                       {
-                 "action":  "moveTo",
-                 "target":  "PP.FloatingZ",
-                 "position":  [80, 80, -200] 
+               "waiting":  {
+                   "always":  {
+                       "target":  "pick",
+                       "cond":  {
+                "type": "evaluateExpression",
+                "expr": "$partReady * $boxReady == 1"
+              }       
+            }     
+          },
+               "pick":  {
+                   "entry":  [
+                       {
+                "action": "sendEvent",
+                "to": "Sensor.PartArrival_SC",
+                "event": {
+                  "type": "reset"
+                }
               },
-                        {
-                 "action":  "moveTo",
-                 "target":  "PP.FloatingY",
-                 "position":  [-6, -40, -171]
+                       {
+                "action": "moveTo",
+                "target": "PP.FloatingZ",
+                "position": [-120, 80, 0],
+                "duration": 600
               },
-                     {
-                 "action":  "moveTo",
-                 "target":  "PP.Finger1",
-                 "position":  [0, -38, 38],
-                "delay": 1500
+                       {
+                "action": "moveTo",
+                "target": "PP.FloatingY",
+                "position": [-6, -175, -171],
+                "duration": 600
               },
-                                       {
-                 "action":  "moveTo",
-                 "target":  "PP.Finger2",
-                 "position":  [0, -38, -38],
-                "delay": 1500
-              }                     
-            ]                   
-          }                 
-        }               
+                       {
+                "action": "moveTo",
+                "target": "PP.Finger1",
+                "position": [0, -38, 3],
+                 "delay":  700,
+                "duration": 600
+              },
+                       {
+                "action": "moveTo",
+                "target": "PP.Finger2",
+                "position": [0, -38, -3],
+                 "delay":  700,
+                "duration": 600
+              }       
+            ],
+                   "after":  {
+                       "1400":  "place"       
+            }     
+          },
+               "place":  {
+                   "entry":  [
+                       {
+                "action": "moveTo",
+                "target": "PP.FloatingY",
+                "position": [-6, -40, -171],
+                "duration": 600
+              },
+                       {
+                "action": "moveTo",
+                "target": "PP.FloatingZ",
+                "position": [-120, 80, -188.25],
+                "duration":  600,
+                "delay":  700
+              },
+                       {
+                "action": "moveTo",
+                "target": "PP.Finger1",
+                "position": [0, -38, 38],
+                "duration":  450,
+                "delay":  1400
+              },
+                       {
+                "action": "moveTo",
+                "target": "PP.Finger2",
+                "position": [0, -38, -38],
+                "duration":  450,
+                "delay":  1400
+              },
+                       {
+                "action": "moveAdditive",
+                "target": "PP.FloatingZ",
+                "position": [0, 0, 188.25],
+                "duration":  600,
+                "delay":  2000
+              },
+                       {
+                "action": "sendEvent",
+                "to": "PP_SC",
+                "event": {
+                  "type": "updateVariableAdd"
+                },
+                "payload": {
+                  "variable": "loaded",
+                  "value": 1
+                }
+              }       
+            ],
+                   "after":  {
+                       "2700":  [
+                           {
+                               "target":  "index",
+                               "cond":  {
+                    "type": "evaluateExpression",
+                     "expr": "$loaded < 5"
+                  }           
+                },
+                           {
+                               "target":  "rest"           
+                }         
+              ]       
+            }     
+          },
+               "index":  {
+                   "entry":  [
+                       {
+                "action": "sendEvent",
+                "to": "B3_SC",
+                "event": {
+                  "type": "B3startB"
+                }
+              },
+                       {
+                "action": "sendEvent",
+                "to": "B1_SC",
+                "event": {
+                  "type": "B1startB"
+                }
+              },
+                       {
+                "action": "sendEvent",
+                "to": "B3_SC",
+                "event": {
+                  "type": "B3stop"
+                },
+                "delay": 400
+              },
+                       {
+                "action": "sendEvent",
+                "to": "B1_SC",
+                "event": {
+                  "type": "B1stop"
+                },
+                "delay": 2800
+              }       
+            ],
+                   "after":  {
+                       "3000":  "waiting"       
+            }     
+          }   
+        } 
       }
     },
     {
@@ -479,121 +644,195 @@
           "unit": 0.5
         }
       ],
-      "position": [2000, 2000, 0],
+      "position": [850, 0, 2000],
       "rotation": [0, 0, 0],
       "placementRelTo": "building",
       "statechart": {
            "id":  "G1_SC",
-           "initial":  "idle",
+           "initial":  "positioning",
            "states":  {
-               "idle":  {
-                   "on":  {
-                       "testBridge":  "bridgeOut"       
-            }     
-          },
-               "bridgeOut":  {
-                   "on":  {
-                       "bridgeBack":  "bridgeHome"       
-            },
-                   "entry":  {
-                       "action":  "moveAdditive",
-                       "target":  "G1.Bridge",
-                       "position":  [0, 0, 100],
-                       "duration":  1500       
-            }     
-          },
-               "bridgeHome":  {
-                   "on":  {
-                       "testCarriage":  "carriageOut"       
-            },
-                   "entry":  {
-                       "action":  "moveAdditive",
-                       "target":  "G1.Bridge",
-                       "position":  [0, 0, -100],
-                       "duration":  1500       
-            }     
-          },
-               "carriageOut":  {
-                   "on":  {
-                       "carriageBack":  "carriageHome"       
-            },
-                   "entry":  {
-                       "action":  "moveAdditive",
-                       "target":  "G1.Carriage",
-                       "position":  [100, 0, 0],
-                       "duration":  1500       
-            }     
-          },
-               "carriageHome":  {
-                   "on":  {
-                       "testLift":  "liftDown"       
-            },
-                   "entry":  {
-                       "action":  "moveAdditive",
-                       "target":  "G1.Carriage",
-                       "position":  [-100, 0, 0],
-                       "duration":  1500       
-            }     
-          },
-               "liftDown":  {
-                   "on":  {
-                       "liftUp":  "liftHome"       
-            },
-                   "entry":  {
-                       "action":  "moveAdditive",
-                       "target":  "G1.Lift",
-                       "position":  [0, -40, 0],
-                       "duration":  1000       
-            }     
-          },
-               "liftHome":  {
-                   "on":  {
-                       "openFingers":  "fingersOpen"       
-            },
-                   "entry":  {
-                       "action":  "moveAdditive",
-                       "target":  "G1.Lift",
-                       "position":  [0, 40, 0],
-                       "duration":  1000       
-            }     
-          },
-               "fingersOpen":  {
-                   "on":  {
-                       "closeFingers":  "fingersClosed"       
-            },
+               "positioning":  {
                    "entry":  [
                        {
-                           "action":  "moveAdditive",
-                           "target":  "G1.FingerLeft",
-                           "position":  [-10, 0, 0],
-                           "duration":  500         
+                "action": "moveAdditive",
+                "target": "G1.Bridge",
+                "position": [0, 0, -2120],
+                "duration": 5000
               },
                        {
-                           "action":  "moveAdditive",
-                           "target":  "G1.FingerRight",
-                           "position":  [10, 0, 0],
-                           "duration":  500         
+                "action": "moveAdditive",
+                "target": "G1.Carriage",
+                "position": [-660, 0, 0],
+                "duration": 2000,
+                "delay": 3000
               }       
-            ]     
+            ],
+                   "after":  {
+                       "5200":  "ready"       
+            }     
           },
-               "fingersClosed":  {
+               "ready":  {
                    "on":  {
-                       "reset":  "idle"       
+                       "secondDestination":  "selectSecondDestination"       
             },
+                   "always":  {
+                       "target":  "moveBox",
+                       "cond":  {
+                "type": "evaluateExpression",
+                "expr": "$boxAtPickup * $pickupRequested == 1"
+              }       
+            }     
+          },
+               "moveBox":  {
                    "entry":  [
                        {
-                           "action":  "moveAdditive",
-                           "target":  "G1.FingerLeft",
-                           "position":  [10, 0, 0],
-                           "duration":  500         
+                "action": "sendEvent",
+                "event": {
+                  "type": "updateVariableSet"
+                },
+                "payload": {
+                  "variable": "pickupRequested",
+                  "value": 0
+                }
               },
                        {
-                           "action":  "moveAdditive",
-                           "target":  "G1.FingerRight",
-                           "position":  [-10, 0, 0],
-                           "duration":  500         
+                "action": "moveAdditive",
+                "target": "G1.Lift",
+                "position": [0, -550, 0],
+                "duration": 3000
+              },
+                       {
+                "action": "moveTo",
+                "target": "G1.FingerLeft",
+                "position": [100, 0, 0],
+                "duration":  1000,
+                "delay":  3100
+              },
+                       {
+                "action": "moveTo",
+                "target": "G1.FingerRight",
+                "position": [-100, 0, 0],
+                "duration":  1000,
+                "delay":  3100
+              },
+                       {
+                "action": "moveAdditive",
+                "target": "G1.Lift",
+                "position": [0, 550, 0],
+                "duration":  3000,
+                "delay": 4200
+              },
+                       {
+                "action": "sendEvent",
+                "to": "Sensor.GantryPickup_SC",
+                "event": {
+                  "type": "reset"
+                },
+                "delay": 5000
+              },
+                       {
+                "action": "moveAdditive",
+                "target": "G1.Carriage",
+                "position": "$transferX",
+                "duration":  6000,
+                "delay":  7300
+              },
+                       {
+                "action": "moveAdditive",
+                "target": "G1.Bridge",
+                "position": [0, 0, 2930],
+                "duration":  9000,
+                "delay": 7800
+              },
+                       {
+                "action": "moveAdditive",
+                "target": "G1.Lift",
+                "position": [0, -650, 0],
+                "duration": 3000,
+                "delay":  17000
+              },
+                       {
+                "action": "moveAdditive",
+                "target": "G1.FingerLeft",
+                "position": [-60, 0, 0],
+                "duration": 1000,
+                "delay":  20100
+              },
+                       {
+                "action": "moveAdditive",
+                "target": "G1.FingerRight",
+                "position": [60, 0, 0],
+                "duration": 1000,
+                "delay": 20100
+              },
+                       {
+                "action": "moveAdditive",
+                "target": "G1.Lift",
+                "position": [0, 650, 0],
+                "duration":  3000,
+                "delay":  21100
+              },
+                       {
+                "action": "moveAdditive",
+                "target": "G1.Bridge",
+                "position": [0, 0, -2930],
+                "duration":  8000,
+                "delay":  21100
+              },
+                       {
+                "action": "moveAdditive",
+                "target": "G1.Carriage",
+                "position": "$returnX",
+                "duration":  6000,
+                "delay": 23000
               }       
-            ]     
+            ],
+                   "after":  {
+                       "29200":  "ready"       
+            }     
+          },
+               "selectSecondDestination":  {
+                   "entry":  {
+              "action": "sendEvent",
+              "event": {
+                "type": "updateVariableSet"
+              },
+              "payload": [
+                {
+                  "variable": "transferX",
+                  "value": [2080, 0, 0]
+                },
+                {
+                  "variable": "returnX",
+                  "value": [-2080, 0, 0]
+                }
+              ]
+            },
+                   "after":  {
+                       "100":  "ready"       
+            }     
+          }   
+        },
+           "context":  {
+               "variables":  {
+                   "transferX":  [1940, 0, 0],
+                   "returnX":  [-1940, 0, 0],
+                   "boxAtPickup":  0,
+                   "pickupRequested":  0     
+          }   
+        },
+           "on":  {
+               "goPickup":  {
+                   "actions":  {
+              "action": "sendEvent",
+              "event": {
+                "type": "updateVariableSet"
+              },
+              "payload": {
+                "variable": "pickupRequested",
+                "value": 1
+              }
+            }     
           }   
         } 
       }
@@ -662,6 +901,7 @@
           "restitution":  0.0,
          "friction":  0.0,
          "MotionType":  "ANIMATED",
+         "ShapeType":  "BOX",
          "isTrigger":  true
       }
     },
@@ -681,6 +921,7 @@
           "restitution":  0.0,
          "friction":  0.0,
          "MotionType":  "ANIMATED",
+         "ShapeType":  "BOX",
          "isTrigger":  true
       }
     },
@@ -693,70 +934,132 @@
           "unit": 1
         }
       ],
-      "position": [200, 0, 0],
+      "position": [188, 0, -1390],
       "rotation": [0, 3.14159, 0],
       "placementRelTo": "building",
       "properties": {
         "mass":  0,
-          "restitution":  0.3,
-         "friction":  0.0,
-         "MotionType":  "ANIMATED"
+         "restitution": 0.3,
+         "friction": 0,
+         "MotionType": "ANIMATED"
       },
       "statechart": {
-                         "id":  "B3_SC",
-                         "initial":  "idle",
-                         "states":  {
-                               "idle":  {
-                                     "on":  {
-                                           "B3startF":  "forward",
-                            "B3startB":  "backward"                         
+           "id":  "B3_SC",
+           "initial":  "idle",
+           "states":  {
+               "idle":  {
+                   "on":  {
+                       "B3startF":  "forward",
+                       "B3startB":  "backward"       
             },
-                                     "entry":  {
-                                           "action":  "surfaceVelocity",
-                                           "target":  "B3",
-                                           "velocity":  [0, 0, 0]                         
-            }                     
+                   "entry":  {
+              "action": "surfaceVelocity",
+              "target": "B3",
+              "velocity": [0, 0, 0]
+            }     
           },
-                               "forward":  {
-                                     "on":  {
-                                           "B3stop":  "idle"                         
+               "forward":  {
+                   "on":  {
+                       "B3stop":  "idle"       
             },
-                                     "entry":  {
-                                           "action":  "surfaceVelocity",
-                                           "target":  "B3",
-                                           "velocity":  [0, 0, 80]                         
-            }                     
+                   "entry":  {
+              "action": "surfaceVelocity",
+              "target": "B3",
+              "velocity": [0, 0, 160]
+            }     
           },
-                               "backward":  {
-                                     "on":  {
-                                           "B3stop":  "idle"                         
+               "backward":  {
+                   "on":  {
+                       "B3stop":  "idle"       
             },
-                                     "entry":  {
-                                           "action":  "surfaceVelocity",
-                                           "target":  "B3",
-                                           "velocity":  [0, 0, -80]                         
-            }                     
-          }                 
-        }             
+                   "entry":  {
+              "action": "surfaceVelocity",
+              "target": "B3",
+              "velocity": [0, 0, -176]
+            }     
+          },
+               "transfer":  {
+                   "entry":  [
+                       {
+                "action": "surfaceVelocity",
+                "target": "B3",
+                "velocity": [0, 0, -176]
+              },
+                       {
+                "action": "sendEvent",
+                "to": "B4_SC",
+                "event": {
+                  "type": "B4startB"
+                }
+              },
+                       {
+                "action": "sendEvent",
+                "to": "B1_SC",
+                "event": {
+                  "type": "B1startB"
+                },
+                "delay": 800
+              },
+                       {
+                "action": "sendEvent",
+                "to": "B1_SC",
+                "event": {
+                  "type": "B1stop"
+                },
+                "delay": 3600
+              }       
+            ],
+                   "after":  {
+                       "3400":  "idle"       
+            },
+                   "on":  {
+                       "B3stop":  "idle"       
+            }     
+          }   
+        },
+           "on":  {
+               "transferBox":  "transfer"   
+        } 
       }
     },
     {
-      "id":  "small_box",
+      "id":  "small_box1",
       "type": "https://w3id.org/ontoeng/factory#Artifact",
       "representations": [
         {
-          "file": "box_small.glb",
+          "file": "box_small_compound.glb",
           "unit": 1
         }
       ],
-      "position": [150, 230, 950],
+      "position": [138, 230, -882],
       "rotation": [0, 0, 0],
       "placementRelTo": "building",
       "properties": {
-        "mass":  0,
-          "restitution":  0.3,
-         "friction":  0.0,
-         "MotionType":  "ANIMATED"
+        "mass":  10,
+         "restitution": 0.3,
+         "friction":  2.0,
+         "MotionType": "DYNAMIC",
+         "ShapeType": "CONVEX_HULL"
+      }
+    },
+    {
+      "id":  "small_box2",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "box_small_compound.glb",
+          "unit": 1
+        }
+      ],
+      "position": [138, 230, -1756],
+      "rotation": [0, 0, 0],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  10,
+         "restitution": 0.3,
+         "friction":  2.0,
+         "MotionType": "DYNAMIC",
+         "ShapeType": "CONVEX_HULL"
       }
     },
     {
@@ -787,8 +1090,891 @@
           "unit": 1
         }
       ],
-      "position": [2300, 0, 3000],
+      "position": [2200, 0, 3000],
       "rotation": [0, 0, 0],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "B4",
+      "type": "https://w3id.org/ontoeng/factory#Conveyor",
+      "representations": [
+        {
+          "file": "Conveyor_Outfeed.glb",
+          "unit": 1
+        }
+      ],
+      "position": [188, 0, 310],
+      "rotation": [0, 3.14159, 0],
+      "placementRelTo": "building",
+      "properties": {
+        "mass": 0,
+         "restitution": 0.3,
+         "friction": 0,
+         "MotionType": "ANIMATED"
+      },
+      "statechart": {
+           "id":  "B4_SC",
+           "initial":  "idle",
+           "states":  {
+               "idle":  {
+                   "on":  {
+                       "B4startF":  "forward",
+                       "B4startB":  "backward"       
+            },
+                   "entry":  {
+              "action": "surfaceVelocity",
+              "target": "B4",
+              "velocity": [0, 0, 0]
+            }     
+          },
+               "forward":  {
+                   "on":  {
+                       "B4stop":  "idle"       
+            },
+                   "entry":  {
+              "action": "surfaceVelocity",
+              "target": "B4",
+              "velocity": [0, 0, 160]
+            }     
+          },
+               "backward":  {
+                   "on":  {
+                       "B4stop":  "idle"       
+            },
+                   "entry":  {
+              "action": "surfaceVelocity",
+              "target": "B4",
+              "velocity": [0, 0, -176]
+            }     
+          }   
+        } 
+      }
+    },
+    {
+      "id":  "BoxGuide.Left",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "box(1, 10, 30, 2500)",
+          "unit": 1
+        }
+      ],
+      "position": [130, 240, -800],
+      "rotation": [0, 0, 0],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+         "restitution":  0,
+         "friction": 0,
+         "MotionType":  "STATIC",
+         "ShapeType": "BOX"
+      }
+    },
+    {
+      "id":  "BoxGuide.Right",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "box(10, 10, 30, 2500)",
+          "unit": 1
+        }
+      ],
+      "position": [250, 240, -800],
+      "rotation": [0, 0, 0],
+      "placementRelTo": "building",
+      "properties": {
+        "mass": 0,
+         "restitution": 0,
+         "friction": 0,
+         "MotionType": "STATIC",
+         "ShapeType": "BOX"
+      }
+    },
+    {
+      "id":  "Sensor.PartArrival",
+      "type": "https://w3id.org/ontoeng/factory#SensorBarrier",
+      "representations": [
+        {
+          "file": "box(1, 4, 8, 4)",
+          "unit": 1
+        }
+      ],
+      "position": [-55, 245, -941],
+      "rotation": [0, 0, 0],
+      "placementRelTo": "building",
+      "statechart": {
+           "id":  "Sensor.PartArrival_SC",
+           "initial":  "idle",
+           "states":  {
+               "idle":  {
+                   "meta":  {
+                       "type":  "sensorIdle"       
+            },
+                   "entry":  [
+                       {
+                           "action":  "sendEvent",
+                           "to":  "PP_SC",
+                           "event":  {
+                               "type":  "updateVariableSet"           
+                },
+                           "payload":  {
+                               "variable":  "partReady",
+                               "value":  0           
+                }         
+              }       
+            ],
+                   "on":  {
+                       "detected":  "detecting",
+                       "reset":  "idle"       
+            }     
+          },
+               "detecting":  {
+                   "meta":  {
+                       "type":  "sensorDetecting"       
+            },
+                   "entry":  [
+                       {
+                           "action":  "sendEvent",
+                           "to":  "B1_SC",
+                           "event":  {
+                               "type":  "B1stop"           
+                }         
+              },
+                       {
+                           "action":  "sendEvent",
+                           "to":  "PP_SC",
+                           "event":  {
+                               "type":  "updateVariableSet"           
+                },
+                           "payload":  {
+                               "variable":  "partReady",
+                               "value":  1           
+                }         
+              }       
+            ],
+                   "on":  {
+                       "cleared":  "idle",
+                       "detected":  "detecting",
+                       "reset":  "idle"       
+            }     
+          }   
+        } 
+      }
+    },
+    {
+      "id":  "Sensor.PartArrival.Receiver",
+      "type": "https://w3id.org/ontoeng/factory#Receiver",
+      "representations": [
+        {
+          "file": "box(1, 4, 8, 4)",
+          "unit": 1
+        }
+      ],
+      "position": [110, 0, 0],
+      "rotation": [0, 0, 0],
+      "placementRelTo": "Sensor.PartArrival",
+      "parentObject": "Sensor.PartArrival"
+    },
+    {
+      "id":  "Sensor.BoxLoading",
+      "type": "https://w3id.org/ontoeng/factory#SensorBarrier",
+      "representations": [
+        {
+          "file": "box(1, 4, 4,4)",
+          "unit": 1
+        }
+      ],
+      "position": [125, 235, -875],
+      "rotation": [0, 0, 0],
+      "placementRelTo": "building",
+      "statechart": {
+           "id":  "Sensor.BoxLoading_SC",
+           "initial":  "idle",
+           "states":  {
+               "idle":  {
+                   "meta":  {
+                       "type":  "sensorIdle"       
+            },
+                   "entry":  [
+                       {
+                           "action":  "sendEvent",
+                           "to":  "PP_SC",
+                           "event":  {
+                               "type":  "updateVariableSet"           
+                },
+                           "payload":  {
+                               "variable":  "boxReady",
+                               "value":  0           
+                }         
+              }       
+            ],
+                   "on":  {
+                       "detected":  "detecting",
+                       "reset":  "idle"       
+            }     
+          },
+               "detecting":  {
+                   "meta":  {
+                       "type":  "sensorDetecting"       
+            },
+                   "entry":  [
+                       {
+                           "action":  "sendEvent",
+                           "to":  "B3_SC",
+                           "event":  {
+                               "type":  "B3stop"           
+                }         
+              },
+                       {
+                           "action":  "sendEvent",
+                           "to":  "PP_SC",
+                           "event":  {
+                               "type":  "updateVariableSet"           
+                },
+                           "payload":  {
+                               "variable":  "boxReady",
+                               "value":  1           
+                }         
+              }       
+            ],
+                   "on":  {
+                       "cleared":  "idle",
+                       "detected":  "detecting",
+                       "reset":  "idle"       
+            }     
+          }   
+        } 
+      }
+    },
+    {
+      "id":  "Sensor.BoxLoading.Receiver",
+      "type": "https://w3id.org/ontoeng/factory#Receiver",
+      "representations": [
+        {
+          "file": "box(1, 4, 4,4)",
+          "unit": 1
+        }
+      ],
+      "position": [130, 0, 0],
+      "rotation": [0, 0, 0],
+      "placementRelTo": "Sensor.BoxLoading",
+      "parentObject": "Sensor.BoxLoading"
+    },
+    {
+      "id":  "Sensor.GantryPickup",
+      "type": "https://w3id.org/ontoeng/factory#SensorBarrier",
+      "representations": [
+        {
+          "file": "box(1, 4, 4, 4)",
+          "unit": 1
+        }
+      ],
+      "position": [125, 235, 256],
+      "rotation": [0, 0, 0],
+      "placementRelTo": "building",
+      "statechart": {
+           "id":  "Sensor.GantryPickup_SC",
+           "initial":  "idle",
+           "states":  {
+               "idle":  {
+                   "meta":  {
+                       "type":  "sensorIdle"       
+            },
+                   "entry":  [
+                       {
+                "action": "sendEvent",
+                "to": "G1_SC",
+                "event": {
+                  "type": "updateVariableSet"
+                },
+                "payload": {
+                  "variable": "boxAtPickup",
+                  "value": 0
+                }
+              }       
+            ],
+                   "on":  {
+                       "detected":  "detecting",
+                       "reset":  "idle"       
+            }     
+          },
+               "detecting":  {
+                   "meta":  {
+                       "type":  "sensorDetecting"       
+            },
+                   "entry":  [
+                       {
+                "action": "sendEvent",
+                "to": "B4_SC",
+                "event": {
+                  "type": "B4stop"
+                }
+              },
+                       {
+                "action": "sendEvent",
+                "to": "G1_SC",
+                "event": {
+                  "type": "updateVariableSet"
+                },
+                "payload": {
+                  "variable": "boxAtPickup",
+                  "value": 1
+                }
+              }       
+            ],
+                   "on":  {
+                       "cleared":  "idle",
+                       "detected":  "detecting",
+                       "reset":  "idle"       
+            }     
+          }   
+        } 
+      }
+    },
+    {
+      "id":  "Sensor.GantryPickup.Receiver",
+      "type": "https://w3id.org/ontoeng/factory#Receiver",
+      "representations": [
+        {
+          "file": "box(1, 4, 4, 4)",
+          "unit": 1
+        }
+      ],
+      "position": [130, 0, 0],
+      "rotation": [0, 0, 0],
+      "placementRelTo": "Sensor.GantryPickup",
+      "parentObject": "Sensor.GantryPickup"
+    },
+    {
+      "id":  "Safety_Fence1",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [-450, 540, -300],
+      "rotation": [0, 0, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence2",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [-450, 540, 350],
+      "rotation": [0, 0, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence3",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [-450, 540, 1000],
+      "rotation": [0, 0, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence4",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [-450, 540, 1650],
+      "rotation": [0, 0, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence5",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [-450, 540, 2300],
+      "rotation": [0, 0, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence6",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [-450, 540, 2950],
+      "rotation": [0, 0, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence7",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [-450, 540, 3600],
+      "rotation": [0, 0, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence14",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [-450, 540, -950],
+      "rotation": [0, 0, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence8",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [-100, 540, 3900],
+      "rotation": [0, -1.5707963267949, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence9",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [550, 540, 3900],
+      "rotation": [0, -1.5707963267949, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence10",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [1200, 540, 3900],
+      "rotation": [0, -1.5707963267949, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence11",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [1850, 540, 3900],
+      "rotation": [0, -1.5707963267949, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence12",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [2500, 540, 3900],
+      "rotation": [0, -1.5707963267949, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence13",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [3150, 540, 3900],
+      "rotation": [0, -1.5707963267949, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence15",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [3450, 540, -300],
+      "rotation": [0, 0, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence16",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [3450, 540, 350],
+      "rotation": [0, 0, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence17",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [3450, 540, 1000],
+      "rotation": [0, 0, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence18",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [3450, 540, 1650],
+      "rotation": [0, 0, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence19",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [3450, 540, 2300],
+      "rotation": [0, 0, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence20",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [3450, 540, 2950],
+      "rotation": [0, 0, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence21",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [3450, 540, 3600],
+      "rotation": [0, 0, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence22",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [3450, 540, -950],
+      "rotation": [0, 0, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence23",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [0, 540, -2450],
+      "rotation": [0, -1.5707963267949, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence24",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [650, 540, -1300],
+      "rotation": [0, -1.5707963267949, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence25",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [1200, 540, -1300],
+      "rotation": [0, -1.5707963267949, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence26",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [1850, 540, -1300],
+      "rotation": [0, -1.5707963267949, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence27",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [2500, 540, -1300],
+      "rotation": [0, -1.5707963267949, -1.5707963267949],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      }
+    },
+    {
+      "id":  "Safety_Fence28",
+      "type": "https://w3id.org/ontoeng/factory#Artifact",
+      "representations": [
+        {
+          "file": "Grid.glb",
+          "unit": 1
+        }
+      ],
+      "position": [3150, 540, -1300],
+      "rotation": [0, -1.5707963267949, -1.5707963267949],
       "placementRelTo": "building",
       "properties": {
         "mass":  0,
