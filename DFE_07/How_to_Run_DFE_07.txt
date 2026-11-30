@@ -1,0 +1,20 @@
+DFE_07 - HOW TO RUN
+Digital Factory Environment
+
+The project files, including the Excel model, JSON files, 3D models, demonstration video and technical report, are available on GitHub.
+
+To run the factory simulation:
+
+1. Open the following link in your web browser:
+
+https://digital-factory.io/vebjs/?inputscene=https://991cw.github.io/DFE/DFE_07/DFE_07&repoMod3d=https://991cw.github.io/DFE/DFE_07/models/
+
+2. Allow VEB.js to load the factory scene and 3D models.
+
+3. IMPORTANT: Wait for the gantry to move into its starting position. Do not start the animation yet. Wait until the gantry and all other equipment have completely stopped moving.
+
+4. Once everything is stationary, click the Animation Play button in VEB.js to start the full factory demonstration.
+
+5. Watch the complete transportation sequence.
+
+No local installation or file download is required to view the simulation.
